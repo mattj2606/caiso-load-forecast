@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+
+# data and artifacts
+data/*.parquet
+data/*.csv
+data/raw/
+data/processed/
+mlruns/
+.metaflow/
+
+# notebooks output
+notebooks/*.html
+
+# build artifacts
+paper/figures/*.png
+paper/figures/*.pdf
+!paper/figures/.gitkeep
